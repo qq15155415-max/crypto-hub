@@ -167,6 +167,42 @@ footer .disc{color:#c3ccdb}
 @media (max-width:520px){.save-box .cta-row .btn{flex-basis:100%}}
 @media (min-width:680px){.dl-grid{grid-template-columns:repeat(2,1fr)}.zero-grid{grid-template-columns:repeat(2,1fr)}.tools-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
 @media (min-width:1024px){.zero-grid{grid-template-columns:repeat(4,1fr)}}
+/* ===== telegram + gumroad funnels ===== */
+.top .wrap{height:auto;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.nav{display:flex;order:3;width:100%;gap:12px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;white-space:nowrap}
+.btn.tg{padding:11px 20px;color:#fff;background:linear-gradient(135deg,#229ED9,#2AABEE);box-shadow:0 6px 18px rgba(42,171,238,.28)}
+.btn.tg:hover{filter:brightness(1.08)}
+.btn.tg svg{width:1.1em;height:1.1em;fill:currentColor;stroke:none}
+.tg-banner{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:22px 20px;border-radius:var(--radius);border:1px solid rgba(42,171,238,.35);background:linear-gradient(135deg,rgba(34,158,217,.16),rgba(19,30,52,.95) 48%,rgba(240,185,11,.08));box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.tg-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 8px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7dd3fc}
+.tg-kicker svg{width:1.15em;height:1.15em;fill:currentColor;stroke:none}
+.tg-banner h2{margin:0 0 8px;font-size:clamp(1.2rem,3.4vw,1.65rem);line-height:1.3}
+.tg-banner p{margin:0 0 12px;color:#c3ccdb;font-size:.95rem}
+.tg-points{display:grid;grid-template-columns:1fr;gap:8px;margin:0;padding:0;list-style:none}
+.tg-points li{display:flex;align-items:flex-start;gap:8px;color:#e8eef8;font-size:.9rem}
+.tg-points li::before{content:"";width:8px;height:8px;margin-top:.45em;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));flex:none}
+.tg-actions{display:flex;flex-direction:column;gap:10px}
+.tg-actions .btn{width:100%;padding:13px 18px}
+.store-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.product{display:flex;flex-direction:column;gap:10px}
+.prod-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.price{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.02em;color:#1a1200;background:linear-gradient(135deg,var(--gold),var(--gold2))}
+.price.free{color:#052e16;background:linear-gradient(135deg,#4ade80,#86efac)}
+.badge-pop{font-size:.74rem;font-weight:800;padding:3px 9px;border-radius:999px;color:#fde68a;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.1)}
+.product h3{margin:0;font-size:1.05rem;line-height:1.4}
+.product p{margin:0;color:#c3ccdb;font-size:.9rem;flex:1}
+.product .meta{font-size:.76rem;color:var(--muted)}
+.product .btn.cta{margin-top:auto}
+.store-foot{display:flex;justify-content:center;margin-top:16px}
+.store-foot .btn{padding:12px 20px}
+section{scroll-margin-top:108px}
+.ex{scroll-margin-top:112px}
+@media (min-width:680px){.store-grid{grid-template-columns:repeat(2,1fr)}.tg-banner{padding:26px 24px}}
+@media (min-width:1024px){.store-grid{grid-template-columns:repeat(3,1fr)}.tg-banner{grid-template-columns:minmax(0,1.6fr) minmax(220px,.7fr);gap:24px}}
+@media (max-width:360px){.top .wrap{align-items:flex-start}.brand span{max-width:46vw}.lang button{padding:4px 8px;font-size:.76rem}section{scroll-margin-top:150px}.ex{scroll-margin-top:154px}}
+@media (min-width:1280px){.top .wrap{height:60px;flex-wrap:nowrap;padding-block:0}.nav{order:0;width:auto;overflow:visible;padding:0;gap:12px}section{scroll-margin-top:70px}.ex{scroll-margin-top:76px}}
 </style>
 </head>
 <body>
@@ -174,6 +210,8 @@ footer .disc{color:#c3ccdb}
   <div class="wrap">
     <a class="brand" href="#top"><img src="data:image/jpeg;base64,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" alt="" width="36" height="36"><span data-zh>小資族福利總站</span><span data-en lang="en">Crypto Perks Hub</span></a>
     <nav class="nav" aria-label="sections">
+      <a href="#telegram"><span data-zh>TG 頻道</span><span data-en lang="en">Telegram</span></a>
+      <a href="#store"><span data-zh>數位工具商店</span><span data-en lang="en">Tool Store</span></a>
       <a href="#calculator"><span data-zh>免費計算機</span><span data-en lang="en">Free calculator</span></a>
       <a href="#toolkit"><span data-zh>免費工具包</span><span data-en lang="en">Free toolkit</span></a>
       <a href="#zero-cost"><span data-zh>零成本福利</span><span data-en lang="en">Zero-cost rewards</span></a>
@@ -197,11 +235,33 @@ footer .disc{color:#c3ccdb}
         <a class="social" href="https://www.tiktok.com/@cc151773sgz" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3v11.5a4 4 0 1 1-4-4"/><path d="M15 3c.4 2.6 2.2 4.4 5 4.7"/></svg><span>TikTok</span></a>
         <a class="social" href="https://www.instagram.com/lion0.831/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg><span>Instagram</span></a>
         <a class="social" href="https://www.threads.com/@lion0.831" target="_blank" rel="noopener noreferrer" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 11.2c-.3-3-2-4.7-4.6-4.7-2.9 0-4.9 2.2-4.9 5.5s2 5.5 4.9 5.5c2.2 0 3.9-1.1 4.3-3 .3-1.6-.7-3-2.8-3.3-2-.3-3.6.6-3.6 2 0 1 .8 1.6 1.9 1.6 1.6 0 2.6-1.4 2.6-3.6 0-3.4-1.3-5.4-3.6-5.4"/></svg><span>Threads</span></a>
+        <a class="social" href="https://t.me/crypto_alpha_hub_tw" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.7.1 1 .8 1 .5 0 .8-.2 1.1-.5l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9L22.9 6c.4-1.4-.5-2-1.4-1.5z" fill="currentColor" stroke="none"/></svg><span>Telegram</span></a>
     </div>
     <div class="hero-cta">
+      <a class="btn tg" href="https://t.me/crypto_alpha_hub_tw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.7.1 1 .8 1 .5 0 .8-.2 1.1-.5l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9L22.9 6c.4-1.4-.5-2-1.4-1.5z"/></svg><span data-zh>加入免費 Telegram 頻道</span><span data-en lang="en">Join Free Telegram Channel</span></a>
       <a class="btn primary" href="#exchanges"><span data-zh>看返佣邀請碼</span><span data-en lang="en">See invite codes</span></a>
+      <a class="btn ghost" href="#store"><span data-zh>數位工具商店</span><span data-en lang="en">Tool Store</span></a>
       <a class="btn ghost" href="#calculator"><span data-zh>免費倉位計算機</span><span data-en lang="en">Free position calculator</span></a>
       <a class="btn ghost" href="#campaigns"><span data-zh>看進行中活動</span><span data-en lang="en">See live campaigns</span></a>
+    </div>
+  </section>
+
+  <section id="telegram" class="wrap" aria-labelledby="tg-title">
+    <div class="tg-banner">
+      <div>
+        <p class="tg-kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.7.1 1 .8 1 .5 0 .8-.2 1.1-.5l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9L22.9 6c.4-1.4-.5-2-1.4-1.5z"/></svg><span data-zh>免費社群</span><span data-en lang="en">Free community</span></p>
+        <h2 id="tg-title"><span data-zh>幣圈零成本活動＆交易工具 Telegram 頻道</span><span data-en lang="en">Free Crypto Alpha &amp; Trading Tools Telegram Channel</span></h2>
+        <p><span data-zh>從 Shorts、Reels、TikTok 或 Threads 過來的話，先加入頻道：每天整理低門檻交易所活動提醒、免費交易工具與策略更新，一則通知就能跟上。</span><span data-en lang="en">Coming from Shorts, Reels, TikTok or Threads? Join the channel for daily low-threshold exchange campaign alerts, free trading tools, and strategy updates in one place.</span></p>
+        <ul class="tg-points">
+          <li><span data-zh>每日低門檻交易所活動提醒</span><span data-en lang="en">Daily low-threshold exchange campaign alerts</span></li>
+          <li><span data-zh>免費交易工具與計算機更新</span><span data-en lang="en">Free trading tools and calculator updates</span></li>
+          <li><span data-zh>策略重點與實用工具通知</span><span data-en lang="en">Strategy notes and practical tool alerts</span></li>
+        </ul>
+      </div>
+      <div class="tg-actions">
+        <a class="btn tg" href="https://t.me/crypto_alpha_hub_tw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.7.1 1 .8 1 .5 0 .8-.2 1.1-.5l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9L22.9 6c.4-1.4-.5-2-1.4-1.5z"/></svg><span data-zh>加入免費 Telegram 頻道</span><span data-en lang="en">Join Free Telegram Channel</span></a>
+        <a class="btn ghost" href="#store"><span data-zh>瀏覽數位工具商店</span><span data-en lang="en">Browse the tool store</span></a>
+      </div>
     </div>
   </section>
 
@@ -286,6 +346,65 @@ footer .disc{color:#c3ccdb}
         </div>
       </article>
     </div>
+  </section>
+
+  <section id="store" class="wrap" aria-labelledby="store-title">
+    <div class="sec-head">
+      <h2 id="store-title"><span data-zh>數位交易工具商店</span><span data-en lang="en">Digital Trading Toolkits</span></h2>
+      <p><span data-zh>免費清單先領，需要完整策略、日誌、追蹤表或 TradingView 指標時，再到 Gumroad 一次下載。全部支援繁中／英文。</span><span data-en lang="en">Start with the free checklist, then grab the full playbook, journal, tracker or TradingView pack on Gumroad. Every product is bilingual ZH / EN.</span></p>
+    </div>
+    <div class="store-grid">
+      <article class="card product">
+        <div class="prod-top">
+          <span class="price free"><span data-zh>FREE / 免費領取</span><span data-en lang="en">FREE / 免費領取</span></span>
+        </div>
+        <h3><span data-zh>免費合約風控與交易前檢查清單</span><span data-en lang="en">Free Crypto Futures Risk &amp; Pre-Trade Checklist</span></h3>
+        <p><span data-zh>一頁雙語檢查：風險規則、進場條件、成本與紀律，下單前逐項勾選。</span><span data-en lang="en">One-page bilingual checks for risk rules, setup, costs and discipline before every entry.</span></p>
+        <span class="meta"><span data-zh>Gumroad · 免費 PDF · $0+</span><span data-en lang="en">Gumroad · Free PDF · $0+</span></span>
+        <a class="btn cta" href="https://nebularis480.gumroad.com/l/wppqd" target="_blank" rel="noopener"><span data-zh>免費領取</span><span data-en lang="en">Get it free</span></a>
+      </article>
+      <article class="card product">
+        <div class="prod-top">
+          <span class="price">$7 USD</span>
+        </div>
+        <h3><span data-zh>25 種加密貨幣與合約實戰策略圖解手冊＋桌面速查表</span><span data-en lang="en">Crypto &amp; Futures Strategy Playbook: 25 Illustrated Setups + Cheat Sheet</span></h3>
+        <p><span data-zh>14 頁圖解 PDF，含 25 種進出場圖解，以及 Monte Carlo 爆倉風險表與桌面速查表。</span><span data-en lang="en">14-page illustrated PDF with 25 chart setups, a Monte Carlo risk-of-ruin table, and a desk cheat sheet.</span></p>
+        <span class="meta"><span data-zh>14 頁圖解 PDF + Monte Carlo 風險表</span><span data-en lang="en">14-page illustrated PDF + Monte Carlo risk-of-ruin table</span></span>
+        <a class="btn cta" href="https://nebularis480.gumroad.com/l/kqoya" target="_blank" rel="noopener"><span data-zh>前往 Gumroad 購買</span><span data-en lang="en">Get on Gumroad</span></a>
+      </article>
+      <article class="card product">
+        <div class="prod-top">
+          <span class="price">$9 USD</span>
+        </div>
+        <h3><span data-zh>合約交易紀錄表＋風險計算工具專業包</span><span data-en lang="en">Crypto Futures Trading Journal &amp; Risk Calculator Toolkit</span></h3>
+        <p><span data-zh>Excel 交易日誌、倉位／風險計算，加上可列印檢核表，一次打包。</span><span data-en lang="en">Excel trading journal, position and risk calculator, plus a printable checklist in one pack.</span></p>
+        <span class="meta"><span data-zh>Excel + PDF 專業包</span><span data-en lang="en">Excel + PDF Pro Bundle</span></span>
+        <a class="btn cta" href="https://nebularis480.gumroad.com/l/pnuer" target="_blank" rel="noopener"><span data-zh>前往 Gumroad 購買</span><span data-en lang="en">Get on Gumroad</span></a>
+      </article>
+      <article class="card product">
+        <div class="prod-top">
+          <span class="price">$9 USD</span>
+        </div>
+        <h3><span data-zh>幣圈空投、交易所活動與理財收益追蹤表</span><span data-en lang="en">Crypto Airdrop, Campaign &amp; Yield Tracker</span></h3>
+        <p><span data-zh>用一張表追蹤空投進度、交易所活動截止日與理財到期提醒。</span><span data-en lang="en">Track airdrop progress, campaign deadlines and yield maturities in one workbook.</span></p>
+        <span class="meta"><span data-zh>8 張工作表 · 1,588 條公式 Excel + 快速上手 PDF</span><span data-en lang="en">8-sheet 1,588-formula Excel + Quick-Start PDF</span></span>
+        <a class="btn cta" href="https://nebularis480.gumroad.com/l/arufsnp" target="_blank" rel="noopener"><span data-zh>前往 Gumroad 購買</span><span data-en lang="en">Get on Gumroad</span></a>
+      </article>
+      <article class="card product">
+        <div class="prod-top">
+          <span class="price">$15 USD</span>
+          <span class="badge-pop"><span data-zh>POPULAR / 熱門</span><span data-en lang="en">POPULAR / 熱門</span></span>
+        </div>
+        <h3><span data-zh>TradingView Pine Script v5 指標包＋雙語安裝指南</span><span data-en lang="en">TradingView Indicator Pack: 3 Pine Script v5 Indicators + Setup Guide</span></h3>
+        <p><span data-zh>三個開源 Pine v5 指標，附 6 頁雙語安裝與使用指南，貼上即可用。</span><span data-en lang="en">Three open-source Pine v5 scripts plus a 6-page bilingual setup guide you can paste in minutes.</span></p>
+        <span class="meta"><span data-zh>3 個開源 Pine v5 腳本 + 6 頁雙語 PDF</span><span data-en lang="en">3 open-source Pine v5 scripts + 6-page bilingual PDF</span></span>
+        <a class="btn cta" href="https://nebularis480.gumroad.com/l/xyjoq" target="_blank" rel="noopener"><span data-zh>前往 Gumroad 購買</span><span data-en lang="en">Get on Gumroad</span></a>
+      </article>
+    </div>
+    <div class="store-foot">
+      <a class="btn ghost" href="https://nebularis480.gumroad.com/" target="_blank" rel="noopener"><span data-zh>瀏覽完整 Gumroad 商店</span><span data-en lang="en">Visit Full Gumroad Store</span></a>
+    </div>
+    <p class="note"><span data-zh>＊數位商品由 Gumroad 結帳與下載；內容僅供教育用途，非投資建議。</span><span data-en lang="en">* Digital products are checked out and downloaded on Gumroad. Educational tools only — not financial advice.</span></p>
   </section>
 
   <section id="zero-cost" class="wrap" aria-labelledby="zero-title">
