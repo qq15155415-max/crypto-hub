@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交易前風險＆共振檢核表｜Pre-Trade Risk &amp; Confluence Checklist</title>
+<meta name="robots" content="index,follow">
+<style>
+:root{--gold:#b8860b}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:#111827;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",Roboto,Arial,sans-serif;line-height:1.45}
+[data-en]{display:none!important}
+html[data-lang="en"] [data-en]{display:inline!important}
+html[data-lang="en"] [data-zh]{display:none!important}
+.bar{position:sticky;top:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:10px 16px;background:#070d17;color:#eef2f8}
+.bar a{color:#fbbf24;text-decoration:none;font-weight:600}
+.bar .acts{display:flex;gap:8px;align-items:center}
+.btn{border:1px solid #fbbf24;background:#fbbf24;color:#1a1200;font:inherit;font-weight:700;padding:7px 14px;border-radius:10px;cursor:pointer}
+.lang{display:inline-flex;border:1px solid rgba(240,185,11,.4);border-radius:999px;padding:2px}
+.lang button{border:0;background:transparent;color:#cbd5e1;font:inherit;font-size:.85rem;padding:4px 10px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fbbf24;color:#1a1200;font-weight:700}
+.page{width:min(820px,100% - 24px);margin:16px auto;background:#fff;padding:22px 24px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+h1{margin:0 0 4px;font-size:1.4rem}
+.sub{margin:0 0 12px;color:#4b5563;font-size:.9rem}
+.meta{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 18px;font-size:.9rem;margin-bottom:12px}
+.meta span.line{display:inline-block;min-width:90px;border-bottom:1px solid #9ca3af}
+h2{font-size:1.02rem;margin:12px 0 6px;padding-bottom:3px;border-bottom:2px solid #f0b90b}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;gap:8px;align-items:flex-start;padding:3px 0;font-size:.92rem}
+li input{margin-top:4px;width:16px;height:16px;flex:none;accent-color:#b8860b}
+.cols{display:grid;grid-template-columns:1fr;gap:0 22px}
+.rule{margin-top:12px;padding:8px 12px;border-left:4px solid #f0b90b;background:#fffbeb;font-size:.88rem}
+.foot{margin-top:10px;font-size:.78rem;color:#6b7280;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.foot a{color:#6b7280}
+@media (min-width:640px){.cols{grid-template-columns:1fr 1fr}.meta{grid-template-columns:repeat(4,1fr)}}
+@media print{
+  .bar{display:none}
+  body{background:#fff}
+  .page{width:100%;margin:0;padding:0;box-shadow:none;border-radius:0}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="../">← <span data-zh>回到福利總站</span><span data-en lang="en">Back to Perks Hub</span></a>
+  <div class="acts">
+    <div class="lang" role="group" aria-label="Language / 語言">
+      <button type="button" data-set-lang="zh" aria-pressed="true">繁體中文</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </div>
+    <button type="button" class="btn" onclick="window.print()"><span data-zh>列印 / 存成 PDF</span><span data-en lang="en">Print / Save as PDF</span></button>
+  </div>
+</div>
+
+<main class="page">
+  <h1><span data-zh>交易前風險＆共振檢核表</span><span data-en lang="en">Pre-Trade Risk &amp; Confluence Checklist</span></h1>
+  <p class="sub"><span data-zh>下單前逐項勾選。任何一項「風險控管」沒勾，就不要下單。</span><span data-en lang="en">Tick every box before you place an order. If any "Risk control" item is unchecked, do not trade.</span></p>
+  <div class="meta">
+    <div><span data-zh>日期</span><span data-en lang="en">Date</span>：<span class="line"></span></div>
+    <div><span data-zh>交易對</span><span data-en lang="en">Pair</span>：<span class="line"></span></div>
+    <div><span data-zh>方向</span><span data-en lang="en">Direction</span>：<span class="line"></span></div>
+    <div><span data-zh>時框</span><span data-en lang="en">Timeframe</span>：<span class="line"></span></div>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2><span data-zh>1. 市場結構與方向</span><span data-en lang="en">1. Market structure &amp; bias</span></h2>
+      <ul>
+        <li><input type="checkbox"><span><span data-zh>高時框（4H／日線）方向已確認</span><span data-en lang="en">Higher-timeframe (4H/Daily) bias confirmed</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>知道目前是趨勢還是盤整</span><span data-en lang="en">I know whether the market is trending or ranging</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>進場位置靠近關鍵支撐／阻力或需求／供給區</span><span data-en lang="en">Entry is near key support/resistance or a demand/supply zone</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>已標出上下方流動性（前高／前低）</span><span data-en lang="en">Liquidity above/below (swing highs/lows) is marked</span></span></li>
+      </ul>
+      <h2><span data-zh>2. 共振訊號</span><span data-en lang="en">2. Confluence</span></h2>
+      <ul>
+        <li><input type="checkbox"><span><span data-zh>至少 2–3 個訊號同方向（結構、區域、動能）</span><span data-en lang="en">At least 2–3 signals agree (structure, zone, momentum)</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>有明確的進場觸發，而不是「感覺會漲」</span><span data-en lang="en">There is a clear entry trigger, not just a feeling</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>避開重大數據／消息公布前後的高波動時段</span><span data-en lang="en">Avoiding high-volatility windows around major news/data</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>資金費率／持倉沒有極端擁擠</span><span data-en lang="en">Funding rate / open interest is not extremely crowded</span></span></li>
+      </ul>
+    </section>
+    <section>
+      <h2><span data-zh>3. 風險控管（必填）</span><span data-en lang="en">3. Risk control (mandatory)</span></h2>
+      <ul>
+        <li><input type="checkbox"><span><span data-zh>單筆風險 ≤ 帳戶的 1–2%</span><span data-en lang="en">Risk per trade ≤ 1–2% of account</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>倉位大小已用「風險 ÷ 停損距離」計算</span><span data-en lang="en">Position size calculated as risk ÷ stop distance</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>停損價已事先設定，且放在結構失效的位置</span><span data-en lang="en">Stop loss is set in advance, beyond invalidation</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>停損距離小於預估爆倉距離</span><span data-en lang="en">Stop distance is smaller than the estimated liquidation distance</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>風報比（R:R）≥ 2</span><span data-en lang="en">Reward-to-risk (R:R) ≥ 2</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>槓桿在自己能承受的範圍內</span><span data-en lang="en">Leverage is within my comfort zone</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>今天還沒碰到每日虧損上限</span><span data-en lang="en">Daily loss limit has not been hit today</span></span></li>
+      </ul>
+      <h2><span data-zh>4. 心態與紀律</span><span data-en lang="en">4. Mindset &amp; discipline</span></h2>
+      <ul>
+        <li><input type="checkbox"><span><span data-zh>不是報復性交易，也不是 FOMO 追單</span><span data-en lang="en">Not revenge trading or FOMO chasing</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>出場計畫（止盈／移動停損）已寫好</span><span data-en lang="en">Exit plan (TP / trailing stop) is written down</span></span></li>
+        <li><input type="checkbox"><span><span data-zh>交易後會記錄到交易日誌</span><span data-en lang="en">I will log this trade in my journal afterwards</span></span></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="rule"><span data-zh>黃金法則：先決定最多能虧多少，再決定倉位多大。活得夠久，才有機會賺到錢。</span><span data-en lang="en">Golden rule: decide the most you can lose first, then decide the position size. Stay in the game long enough to profit.</span></div>
+  <div class="foot">
+    <span><span data-zh>非投資建議，交易有風險。</span><span data-en lang="en">Not financial advice. Trading involves risk.</span></span>
+    <a href="https://qq15155415-max.github.io/crypto-hub/">qq15155415-max.github.io/crypto-hub</a>
+  </div>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function setLang(l){l=l==="en"?"en":"zh";root.setAttribute("data-lang",l);root.setAttribute("lang",l==="en"?"en":"zh-Hant");
+    var b=document.querySelectorAll("[data-set-lang]");for(var i=0;i<b.length;i++)b[i].setAttribute("aria-pressed",b[i].getAttribute("data-set-lang")===l?"true":"false");
+    try{localStorage.setItem("hub-lang",l);}catch(e){}}
+  var q=new URLSearchParams(location.search).get("lang"),saved=null;
+  try{saved=localStorage.getItem("hub-lang");}catch(e){}
+  setLang(q||saved||((navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en"));
+  var b=document.querySelectorAll("[data-set-lang]");
+  for(var i=0;i<b.length;i++)b[i].addEventListener("click",function(){setLang(this.getAttribute("data-set-lang"));});
+})();
+</script>
+</body>
+</html>
