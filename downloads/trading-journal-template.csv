@@ -1,0 +1,4 @@
+﻿日期 Date,交易所 Exchange,交易對 Pair,方向 Direction,槓桿 Leverage,進場價 Entry,停損價 Stop Loss,止盈價 Take Profit,倉位價值 Position (USDT),數量 Qty,風險金額 Risk (USDT),手續費 Fees (USDT),出場價 Exit,盈虧 PnL (USDT),R 倍數 R Multiple,是否遵守計畫 Followed Plan?,覆盤筆記 Notes
+2026-12-01,Binance,BTCUSDT,Long 多,5,95000,94000,98000,4750,0.05,50,4.75,98000,145.25,2.91,Yes 是,"範例：回踩需求區進場，照計畫止盈 / Sample: entered on demand-zone retest, TP hit as planned"
+2026-12-02,OKX,ETHUSDT,Short 空,3,3600,3660,3450,1800,0.5,30,1.8,3660,-31.8,-1.06,Yes 是,"範例：停損被觸發但風險在計畫內 / Sample: stopped out, loss stayed within planned risk"
+2026-12-03,Bybit,SOLUSDT,Long 多,10,200,196,212,2000,10,40,2,205,48,1.20,No 否,"範例：提前手動平倉，記錄情緒原因 / Sample: closed early manually, note the emotional reason"
