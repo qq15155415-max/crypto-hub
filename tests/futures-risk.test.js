@@ -181,6 +181,10 @@ test("page keeps referrals and publishes the three calculators", function () {
   assert.match(html, /js\/futures-risk\.js/);
   assert.match(html, /https:\/\/nebularis480\.gumroad\.com\/l\/saljln/);
   assert.match(html, /https:\/\/nebularis480\.gumroad\.com\/l\/wppqd/);
+  assert.match(html, /https:\/\/nebularis480\.gumroad\.com\/l\/fczygy/);
+  assert.match(html, /https:\/\/github\.com\/qq15155415-max\/crypto-trading-toolkit\/blob\/main\/indicators\/MTF_EMA_VWAP_Trend_ATR_Lite\.pine/);
+  assert.match(html, /https:\/\/github\.com\/qq15155415-max\/crypto-trading-toolkit/);
+  assert.match(html, /MTF EMA &amp; VWAP Trend \+ ATR Risk Levels \(Lite\)/);
   assert.match(html, /https:\/\/nebularis480\.gumroad\.com\//);
   assert.match(html, /非投資建議/);
   assert.match(html, /Not financial advice/);
