@@ -299,6 +299,7 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
   .risk-panel .calc-form,.risk-panel .outs{grid-template-columns:1fr}
 }
 @media (min-width:680px){.targets{grid-template-columns:repeat(3,minmax(0,1fr))}.cta-cards{grid-template-columns:repeat(3,1fr)}}
+.chip[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -657,13 +658,13 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
         <div class="zh-top"><span class="num">2</span><h3><span data-zh>閱讀賺幣／答題測驗</span><span data-en lang="en">Read-to-Earn &amp; quizzes</span></h3></div>
         <p><span data-zh>看完新幣或新功能介紹後回答幾題，答對可分獎池；猜詞、留言、分享等社群任務也常有獎勵。</span><span data-en lang="en">Read a short intro about a new token or feature, answer a few questions and share the pool; word games, comments and shares often pay too.</span></p>
         <ol><li><span data-zh>留意 Learn &amp; Earn、Word of the Day 等活動</span><span data-en lang="en">Look for Learn &amp; Earn, Word of the Day and similar events</span></li><li><span data-zh>確認截止時間與地區限制</span><span data-en lang="en">Check deadlines and regional limits</span></li></ol>
-        <div class="chips-ex"><a href="#ex-binance" class="live">Binance</a><a href="#ex-gate" class="live">Gate</a><a href="#campaigns" class="live"><span data-zh>看進行中活動 →</span><span data-en lang="en">Live campaigns →</span></a><a href="#ex-okx">OKX</a><a href="#ex-bybit">Bybit</a><a href="#ex-mexc">MEXC</a></div>
+        <div class="chips-ex" data-live-group="quiz"><a href="#ex-binance">Binance</a><a href="#ex-gate" class="live">Gate</a><a href="#campaigns" class="live"><span data-zh>看進行中活動 →</span><span data-en lang="en">Live campaigns →</span></a><a href="#ex-okx">OKX</a><a href="#ex-bybit">Bybit</a><a href="#ex-mexc">MEXC</a></div>
       </article>
       <article class="card zero">
         <div class="zh-top"><span class="num">3</span><h3><span data-zh>穩定幣理財 Flash Earn / PoolX</span><span data-en lang="en">Stablecoin Flash Earn / PoolX</span></h3></div>
         <p><span data-zh>如果你手上本來就有 USDT、RLUSD 等穩定幣，可放進短期理財或新幣挖礦池賺收益，價格波動風險相對低（仍有平台風險）。</span><span data-en lang="en">If you already hold stablecoins like USDT or RLUSD, short-term earn or new-token mining pools can add yield with relatively low price risk (platform risk remains).</span></p>
         <ol><li><span data-zh>優先選穩定幣池，避免為了活動追高買幣</span><span data-en lang="en">Prefer stablecoin pools; don't chase tokens just for a campaign</span></li><li><span data-zh>看清楚鎖倉期與提前贖回規則</span><span data-en lang="en">Check lock-up and early redemption rules</span></li></ol>
-        <div class="chips-ex"><a href="#ex-okx" class="live">OKX</a><a href="#ex-bybit" class="live">Bybit</a><a href="#ex-binance">Binance</a><a href="#ex-gate">Gate</a><a href="#ex-bitget">Bitget</a></div>
+        <div class="chips-ex" data-live-group="earn"><a href="#ex-okx">OKX</a><a href="#ex-bybit" class="live">Bybit</a><a href="#ex-binance">Binance</a><a href="#ex-gate">Gate</a><a href="#ex-bitget">Bitget</a></div>
       </article>
       <article class="card zero">
         <div class="zh-top"><span class="num">4</span><h3><span data-zh>免費返佣註冊</span><span data-en lang="en">Free fee-rebate sign-up</span></h3></div>
@@ -883,93 +884,9 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
       <p><span data-zh>依截止時間排序，越快到期越前面。每張卡片標示門檻類型，參加前請以官方活動頁規則為準。</span><span data-en lang="en">Sorted by deadline, ending soonest first. Each card shows its entry requirement; official event rules prevail.</span></p>
     </div>
     <div class="chips" role="group" aria-label="Filter by exchange">
-      <button type="button" class="chip active" data-filter="all" aria-pressed="true"><span data-zh>全部</span><span data-en lang="en">All</span> <b>15</b></button><button type="button" class="chip" data-filter="Binance" aria-pressed="false">Binance <b>1</b></button><button type="button" class="chip" data-filter="OKX" aria-pressed="false">OKX <b>1</b></button><button type="button" class="chip" data-filter="Bybit" aria-pressed="false">Bybit <b>3</b></button><button type="button" class="chip" data-filter="Bitget" aria-pressed="false">Bitget <b>3</b></button><button type="button" class="chip" data-filter="Gate.io" aria-pressed="false">Gate.io <b>3</b></button><button type="button" class="chip" data-filter="MEXC" aria-pressed="false">MEXC <b>3</b></button><button type="button" class="chip" data-filter="CoinW" aria-pressed="false">CoinW <b>1</b></button>
+      <button type="button" class="chip active" data-filter="all" aria-pressed="true"><span data-zh>全部</span><span data-en lang="en">All</span> <b>11</b></button><button type="button" class="chip" data-filter="Bybit" aria-pressed="false">Bybit <b>4</b></button><button type="button" class="chip" data-filter="Bitget" aria-pressed="false">Bitget <b>1</b></button><button type="button" class="chip" data-filter="Gate.io" aria-pressed="false">Gate.io <b>1</b></button><button type="button" class="chip" data-filter="MEXC" aria-pressed="false">MEXC <b>3</b></button><button type="button" class="chip" data-filter="WEEX" aria-pressed="false">WEEX <b>1</b></button><button type="button" class="chip" data-filter="CoinW" aria-pressed="false">CoinW <b>1</b></button>
     </div>
     <div class="grid camp-grid" id="camp-grid">
-      <article class="card camp" data-ex="Bitget">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#00f0ff">Bitget</span>
-          <span class="tag tag-low"><span data-zh>低門檻</span><span data-en lang="en">Low bar</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>Bitget Onchain 交易挑戰第 141 輪（BSC）</span><span data-en lang="en">Bitget Onchain Trading Challenge Round 141 (BSC)</span></h3>
-        <p class="camp-sum"><span data-zh>報名新用戶可得 5 USDT 手續費返還券（活動結束後發放）。交易 BSC 鏈上幣種，每日交易量 50 USDT 可開 1 次盲盒（最高 100 USDT 加密貨幣券）；每日交易滿 100 USDT 起有保底獎勵。</span><span data-en lang="en">New users who register get a 5 USDT fee rebate voucher (issued after the event). Trade BSC onchain tokens: 50 USDT daily volume = 1 mystery box (USDT crypto voucher up to 100 USDT); daily volume from 100 USDT earns guaranteed rewards.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-21 00:00（台北時間）</span><span data-en lang="en">Ends 2026-12-21 00:00 (Taipei)</span></span>
-          <a class="btn link" href="https://www.bitget.com/support/articles/12560603903081" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="Binance">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#f0b90b">Binance</span>
-          <span class="tag tag-low"><span data-zh>低門檻</span><span data-en lang="en">Low bar</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>幣安每日猜詞 Word of the Day：量子安全</span><span data-en lang="en">Binance Word of the Day: Quantum Security</span></h3>
-        <p class="camp-sum"><span data-zh>答題遊戲：活動期間累計答對至少 5 題，可均分 4 BNB 獎池；再完成指定交易任務（非零費率交易累計 $50 等），可按答對比例分享 10 BNB 獎池（每人上限 0.01 BNB）。不適用 EEA。</span><span data-en lang="en">Word-guessing game: get at least 5 correct answers during the event to equally share a 4 BNB pool; also complete a trading task (e.g. $50 cumulative non-zero-fee volume) to share a 10 BNB pool by correct answers (max 0.01 BNB per user). Not available in the EEA.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-21 07:59（台北時間）</span><span data-en lang="en">Ends 2026-12-21 07:59 (Taipei)</span></span>
-          <a class="btn link" href="https://www.binance.com/en/support/announcement/0e5e97c083c346a6a9fa2dc049477811" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="Gate.io">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#4f8bff">Gate.io</span>
-          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>Gate Square 理財加息週</span><span data-en lang="en">Gate Square Earn Rate-Up Week</span></h3>
-        <p class="camp-sum"><span data-zh>前 500 名報名者可領 10 USDT 合約倉位體驗券。在 Gate Square 用 #GateEarnRateUpWeek 發原創文，累計 1／3／5／7 篇最高可拿 70 USDT 體驗券。</span><span data-en lang="en">First 500 registrants get a 10 USDT futures position voucher. Post original content on Gate Square with #GateEarnRateUpWeek; 1/3/5/7 cumulative posts unlock up to 70 USDT in vouchers.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-21 22:00（台北時間）</span><span data-en lang="en">Ends 2026-12-21 22:00 (Taipei)</span></span>
-          <a class="btn link" href="https://www.gate.com/announcements/article/103377" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="Bitget">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#00f0ff">Bitget</span>
-          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>Bitget CFD 模擬交易比賽</span><span data-en lang="en">Bitget CFD Demo Trading Competition</span></h3>
-        <p class="camp-sum"><span data-zh>用 CFD 模擬帳戶交易、不動用真金，依模擬淨利排名：第 1 名 1,000 USDT 現金券、第 2 名 800、第 3 名 600，前 50 名都有獎勵。僅限部分地區。</span><span data-en lang="en">Trade with a CFD demo account (no real funds) and rank by demo net profit: 1st 1,000 USDT cash voucher, 2nd 800, 3rd 600; top 50 all win rewards. Selected regions only.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-22 19:00（台北時間）</span><span data-en lang="en">Ends 2026-12-22 19:00 (Taipei)</span></span>
-          <a class="btn link" href="https://www.bitget.com/support/articles/12560603902243" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="OKX">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#e6e8ee">OKX</span>
-          <span class="tag tag-low"><span data-zh>低門檻</span><span data-en lang="en">Low bar</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>OKX Flash Earn Lite（STRN）</span><span data-en lang="en">OKX Flash Earn Lite (STRN)</span></h3>
-        <p class="camp-sum"><span data-zh>申購 BTC、OKB、RLUSD 或 STRN，瓜分 4,000,000 STRN 空投，另享 Simple Earn 利息。最低申購 0.001 BTC／1 OKB／1 RLUSD／135 STRN，可隨時贖回。需完成身分驗證。</span><span data-en lang="en">Subscribe BTC, OKB, RLUSD or STRN to share 4,000,000 STRN, plus Simple Earn interest. Minimum 0.001 BTC / 1 OKB / 1 RLUSD / 135 STRN; redeem anytime. Identity verification required.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-23 15:00（台北時間）</span><span data-en lang="en">Ends 2026-12-23 15:00 (Taipei)</span></span>
-          <a class="btn link" href="https://www.okx.com/help/okx-flash-earn-lite-strn-is-now-live-subscribe-btc-okb-rlusd-or-strn-to-share-4000000-strn" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="MEXC">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#2ebd85">MEXC</span>
-          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>MEXC Build a Better MEXC 點子徵集</span><span data-en lang="en">MEXC Build a Better MEXC: Idea Contest</span></h3>
-        <p class="camp-sum"><span data-zh>提交產品改善點子：每則入選 20 USDT（最多 5 則、最高 100 USDT）；票選前 50 名另有排名獎勵（第 1 名 2,000 USDT），合計最高 2,100 USDT。需完成 KYC；投稿至 12/23。</span><span data-en lang="en">Submit product ideas: 20 USDT per shortlisted idea (up to 5, max 100 USDT); top-50 vote ranking adds rewards (1st place 2,000 USDT), up to 2,100 USDT total. KYC required; submissions close Dec 23.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-23 23:59（台北時間）</span><span data-en lang="en">Ends 2026-12-23 23:59 (Taipei)</span></span>
-          <a class="btn link" href="https://www.mexc.com/announcements/article/17827791540193" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="card camp" data-ex="Gate.io">
-        <div class="camp-top">
-          <span class="ex-pill" style="--brand:#4f8bff">Gate.io</span>
-          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
-        </div>
-        <h3 class="camp-title"><span data-zh>Gate Social 留言挑戰</span><span data-en lang="en">Gate Social Comment Challenge</span></h3>
-        <p class="camp-sum"><span data-zh>報名後在 Gate Square 或 Gate Live 留言：前 500 名首次有效留言領 10 USDT 合約倉位體驗券；累計留言打卡 2–10 天最高 100 USDT，每人合計最高 120 USDT 體驗券。</span><span data-en lang="en">After registering, comment on Gate Square or Gate Live: the first 500 valid first comments get a 10 USDT futures position voucher; 2–10 check-in days unlock up to 100 USDT, up to 120 USDT in vouchers per user.</span></p>
-        <div class="camp-foot">
-          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-27 22:00（台北時間）</span><span data-en lang="en">Ends 2026-12-27 22:00 (Taipei)</span></span>
-          <a class="btn link" href="https://www.gate.com/announcements/article/103376" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
       <article class="card camp" data-ex="Gate.io">
         <div class="camp-top">
           <span class="ex-pill" style="--brand:#4f8bff">Gate.io</span>
@@ -1004,6 +921,42 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
         <div class="camp-foot">
           <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-31 23:59（台北時間）</span><span data-en lang="en">Ends 2026-12-31 23:59 (Taipei)</span></span>
           <a class="btn link" href="https://www.bitget.com/support/articles/12560603903399" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="card camp" data-ex="Bybit" data-end="2027-01-01T00:00:00+08:00">
+        <div class="camp-top">
+          <span class="ex-pill" style="--brand:#f7a600">Bybit</span>
+          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
+        </div>
+        <h3 class="camp-title"><span data-zh>Bybit 官方轉推抽獎</span><span data-en lang="en">Bybit Official Repost Giveaway</span></h3>
+        <p class="camp-sum"><span data-zh>追蹤 @Bybit_Official，轉推並標記朋友，可參加抽獎；10 位獲獎者各得 100 USDT。</span><span data-en lang="en">Follow @Bybit_Official, repost, and tag friends to enter. 10 winners receive 100 USDT each.</span></p>
+        <div class="camp-foot">
+          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-31（官方未註明時刻）</span><span data-en lang="en">Ends 2026-12-31 (time not specified)</span></span>
+          <a class="btn link" href="https://x.com/Bybit_Official/status/2136492165706420422" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="card camp" data-ex="WEEX" data-end="2027-01-01T00:00:00+08:00">
+        <div class="camp-top">
+          <span class="ex-pill" style="--brand:#f0b90b">WEEX</span>
+          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
+        </div>
+        <h3 class="camp-title"><span data-zh>WEEX 聖誕許願樹</span><span data-en lang="en">WEEX Christmas Wish Tree</span></h3>
+        <p class="camp-sum"><span data-zh>從官方貼文進入活動，寫下願望、填寫 WEEX UID 並選擇城市來點燈，再分享到 X 並標記 @weexcn，抽 10 人各得 20 USDT。</span><span data-en lang="en">Open the event from the official post, write a wish, enter your WEEX UID, and choose a city to light a wish. Share to X and tag @weexcn for a chance to win; 10 winners receive 20 USDT each.</span></p>
+        <div class="camp-foot">
+          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2026-12-31（官方未註明時刻）</span><span data-en lang="en">Ends 2026-12-31 (time not specified)</span></span>
+          <a class="btn link" href="https://x.com/WeexCn/status/2134223981750472934" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="card camp" data-ex="MEXC" data-end="2027-01-06T00:00:00+08:00">
+        <div class="camp-top">
+          <span class="ex-pill" style="--brand:#3e8cff">MEXC</span>
+          <span class="tag tag-zero"><span data-zh>零門檻</span><span data-en lang="en">No-cost</span></span>
+        </div>
+        <h3 class="camp-title"><span data-zh>MEXC 2027 新年許願池</span><span data-en lang="en">MEXC 2027 New Year Wish Pool</span></h3>
+        <p class="camp-sum"><span data-zh>引用官方貼文，分享你與 MEXC 的故事和新年願望，帶上 #BetterIsBuilt，再到原文留言 MEXC UID 與貼文連結。抽 3 人送 MEXC 品牌周邊。</span><span data-en lang="en">Quote the official post with your story with MEXC and a New Year wish, include #BetterIsBuilt, then reply to the original post with your MEXC UID and post link. 3 winners receive MEXC merchandise.</span></p>
+        <div class="camp-foot">
+          <span class="deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-zh>截止 2027-01-05（官方未註明時刻）</span><span data-en lang="en">Ends 2027-01-05 (time not specified)</span></span>
+          <a class="btn link" href="https://x.com/MEXCZH/status/2136326074216636927" target="_blank" rel="noopener noreferrer"><span data-zh>查看活動</span><span data-en lang="en">View event</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
       <article class="card camp" data-ex="MEXC">
@@ -1067,7 +1020,8 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
         </div>
       </article>
     </div>
-    <p class="note"><span data-zh>＊活動內容整理自各交易所官方公告（2026-12-19），獎勵數量有限、可能提前結束或有地區限制；體驗券／贈金通常有使用條件。</span><span data-en lang="en">* Summaries are based on official exchange announcements (2026-12-19). Rewards are limited, may end early, or be region-restricted; vouchers and bonuses usually have usage conditions.</span></p>
+    <p class="note" id="campaigns-empty" hidden><span data-zh>目前沒有進行中的活動。</span><span data-en lang="en">There are no live campaigns at the moment.</span></p>
+    <p class="note"><span data-zh>＊活動內容整理自各交易所官方公告（更新於 2026-12-29），獎勵數量有限、可能提前結束或有地區限制；體驗券／贈金通常有使用條件。</span><span data-en lang="en">* Summaries are based on official exchange announcements (updated 2026-12-29). Rewards are limited, may end early, or be region-restricted; vouchers and bonuses usually have usage conditions.</span></p>
   </section>
 </main>
 
@@ -1075,7 +1029,7 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
   <div class="wrap">
     <p class="disc"><span data-zh>非投資建議，請自行評估風險並遵守所在地法規</span><span data-en lang="en">Not financial advice. DYOR and follow local regulations.</span></p>
     <p><span data-zh>部分連結為邀請連結，透過連結註冊可能讓本站獲得返佣，不會增加你的費用。</span><span data-en lang="en">Some links are referral links; signing up through them may earn this site a commission at no extra cost to you.</span></p>
-    <p><span data-zh>最後更新：2026-12-22</span><span data-en lang="en">Last updated: 2026-12-22</span></p>
+    <p><span data-zh>最後更新：2026-12-29</span><span data-en lang="en">Last updated: 2026-12-29</span></p>
   </div>
 </footer>
 
@@ -1173,19 +1127,65 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
 
   var chips = document.querySelectorAll(".chip");
   var camps = document.querySelectorAll(".camp");
+  var currentFilter = "all";
+
+  function campaignEnd(card) {
+    var explicit = card.getAttribute("data-end");
+    if (explicit) return Date.parse(explicit);
+    var label = card.querySelector(".deadline [data-en]");
+    var m = label && label.textContent.match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
+    if (!m) return NaN;
+    var dayStart = Date.UTC(+m[1], +m[2] - 1, +m[3]) - 8 * 60 * 60 * 1000;
+    return dayStart + (+m[4] * 60 + +m[5]) * 60 * 1000;
+  }
+
+  function refreshCampaigns() {
+    var now = Date.now();
+    for (var i = 0; i < chips.length; i++) {
+      var chip = chips[i];
+      var count = 0;
+      var cf = chip.getAttribute("data-filter");
+      for (var j = 0; j < camps.length; j++) {
+        var ce = campaignEnd(camps[j]);
+        if ((isNaN(ce) || now < ce) && (cf === "all" || camps[j].getAttribute("data-ex") === cf)) count++;
+      }
+      var badge = chip.querySelector("b");
+      if (badge) badge.textContent = String(count);
+      chip.hidden = cf !== "all" && count === 0;
+    }
+    for (var a = 0; a < chips.length; a++) {
+      if (chips[a].getAttribute("data-filter") === currentFilter && chips[a].hidden) currentFilter = "all";
+    }
+    for (var b = 0; b < chips.length; b++) {
+      var on = chips[b].getAttribute("data-filter") === currentFilter;
+      chips[b].classList.toggle("active", on);
+      chips[b].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    for (var c = 0; c < camps.length; c++) {
+      var expiry = campaignEnd(camps[c]);
+      camps[c].hidden = (!isNaN(expiry) && now >= expiry) ||
+        !(currentFilter === "all" || camps[c].getAttribute("data-ex") === currentFilter);
+    }
+    var remaining = document.querySelector("#campaigns-empty");
+    if (remaining) {
+      var any = false;
+      for (var d = 0; d < camps.length; d++) if (!camps[d].hidden) any = true;
+      remaining.hidden = any;
+    }
+  }
+
   for (var k = 0; k < chips.length; k++) {
     chips[k].addEventListener("click", function () {
-      var f = this.getAttribute("data-filter");
-      for (var a = 0; a < chips.length; a++) {
-        var on = chips[a] === this;
-        chips[a].classList.toggle("active", on);
-        chips[a].setAttribute("aria-pressed", on ? "true" : "false");
-      }
-      for (var b = 0; b < camps.length; b++) {
-        camps[b].hidden = !(f === "all" || camps[b].getAttribute("data-ex") === f);
-      }
+      currentFilter = this.getAttribute("data-filter");
+      refreshCampaigns();
     });
   }
+  refreshCampaigns();
+  setInterval(refreshCampaigns, 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) refreshCampaigns();
+  });
+  window.addEventListener("pageshow", refreshCampaigns);
 })();
 </script>
 
@@ -1284,5 +1284,35 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
 </script>
 <script src="js/futures-risk.js"></script>
 <script src="js/futures-risk-ui.js"></script>
+<script>
+(function () {
+  var mapping = {"quiz": [["#ex-gate", "https://www.gate.com/announcements/article/103333"]], "earn": [["#ex-bybit", "https://announcements.bybit.com/en-US/article/rlusd-hold-earn-phase-6-up-to-3-75-apr-on-rlusd-1-5m-xrp-rewards--art75f11285d41d/"]]};
+  function update() {
+    Object.keys(mapping).forEach(function (group) {
+      var el = document.querySelector('[data-live-group="' + group + '"]');
+      if (!el) return;
+      mapping[group].forEach(function (pair) {
+        var link = el.querySelector('a[href="' + pair[0] + '"]');
+        if (!link) return;
+        var cards = document.querySelectorAll('.camp');
+        var active = false;
+        for (var i = 0; i < cards.length; i++) {
+          var a = cards[i].querySelector('a');
+          if (!a || a.getAttribute('href') !== pair[1]) continue;
+          var d = cards[i].querySelector('.deadline [data-en]').textContent.match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
+          if (!d) continue;
+          var end = Date.UTC(+d[1], +d[2]-1, +d[3], +d[4], +d[5]) - 28800000;
+          if (Date.now() < end) active = true;
+        }
+        link.classList.toggle('live', active);
+      });
+    });
+  }
+  update();
+  setInterval(update, 60000);
+  document.addEventListener('visibilitychange', update);
+  window.addEventListener('pageshow', update);
+})();
+</script>
 </body>
 </html>
