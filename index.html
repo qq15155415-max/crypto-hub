@@ -1338,5 +1338,102 @@ a.cta-card .go{color:var(--gold2);font-size:.84rem;font-weight:800}
   window.addEventListener('pageshow', update);
 })();
 </script>
+<script>
+/* Crypto Hub analytics: anonymous daily counts of visits by source and outbound clicks. No cookies, no personal data. */
+(function () {
+  var ENDPOINT = "https://crypto-hub-analytics.qq15155415.workers.dev/event";
+  var ALIAS = { yt: "youtube", youtube: "youtube", threads: "threads", ig: "instagram", instagram: "instagram",
+    tiktok: "tiktok", tt: "tiktok", tg: "telegram", telegram: "telegram", x: "x", twitter: "x", tv: "tradingview", tradingview: "tradingview" };
+  function hostSrc(h) {
+    h = (h || "").toLowerCase();
+    if (!h) return "";
+    if (/(^|\.)youtube\.com$|(^|\.)youtu\.be$/.test(h)) return "youtube";
+    if (/(^|\.)threads\.(com|net)$/.test(h)) return "threads";
+    if (/(^|\.)instagram\.com$/.test(h)) return "instagram";
+    if (/(^|\.)tiktok\.com$/.test(h)) return "tiktok";
+    if (h === "t.me" || /(^|\.)telegram\.org$/.test(h)) return "telegram";
+    if (/(^|\.)x\.com$|(^|\.)twitter\.com$|(^|\.)t\.co$/.test(h)) return "x";
+    if (/(^|\.)tradingview\.com$/.test(h)) return "tradingview";
+    if (h === location.hostname) return "";
+    return "other";
+  }
+  function detectSrc() {
+    var q = "";
+    try {
+      var p = new URLSearchParams(location.search);
+      q = (p.get("src") || p.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 32);
+    } catch (e) {}
+    var s = "";
+    if (q) s = ALIAS[q] || q;
+    if (!s) {
+      try { if (document.referrer) s = hostSrc(new URL(document.referrer).hostname); } catch (e) {}
+    }
+    if (!s) { try { s = sessionStorage.getItem("ch_src") || ""; } catch (e) {} }
+    if (!s) s = "direct";
+    try { sessionStorage.setItem("ch_src", s); } catch (e) {}
+    return s;
+  }
+  var SRC = detectSrc();
+  function send(kind, target) {
+    try {
+      var body = JSON.stringify({ kind: kind, target: target, src: SRC });
+      if (navigator.sendBeacon) {
+        if (navigator.sendBeacon(ENDPOINT, new Blob([body], { type: "text/plain;charset=UTF-8" }))) return;
+      }
+      if (window.fetch) fetch(ENDPOINT, { method: "POST", body: body, keepalive: true, mode: "cors", credentials: "omit" })["catch"](function () {});
+    } catch (e) {}
+  }
+  function slug(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40); }
+  function targetOf(a) {
+    var href = a.getAttribute("href") || "";
+    if (!/^https?:/i.test(a.href) && href.indexOf("downloads/") !== 0) return "";
+    var host = "", path = "";
+    try { var u = new URL(a.href, location.href); host = u.hostname.toLowerCase(); path = u.pathname; } catch (e) { return ""; }
+    var camp = a.closest ? a.closest("article.camp") : null;
+    if (camp) {
+      var seg = path.split("/").filter(Boolean).pop() || "";
+      return "campaign:" + slug(camp.getAttribute("data-ex") || host) + ":" + slug(seg).slice(0, 40);
+    }
+    var ex = a.closest ? a.closest("article.ex") : null;
+    if (ex && ex.id) return "referral:" + slug(ex.id.replace(/^ex-/, ""));
+    if (/(^|\.)gumroad\.com$/.test(host)) {
+      var m = path.match(/\/l\/([^\/?#]+)/);
+      return m ? "gumroad:" + slug(m[1]) : "gumroad:store";
+    }
+    if (host === location.hostname) {
+      if (href.indexOf("downloads/") === 0) return "download:" + slug(href.split("/").pop());
+      return "";
+    }
+    var refMap = [[/binance\.com$/, "binance"], [/(^|\.)okx\.com$/, "okx"], [/(^|\.)bybit\.com$/, "bybit"], [/bitget\.com$/, "bitget"],
+      [/(^|\.)gate\.com$/, "gate"], [/(^|\.)mexc\.com$/, "mexc"], [/bingxzone\.com$/, "bingx"], [/(^|\.)coinw\.com$/, "coinw"],
+      [/(^|\.)pionex\.com$/, "pionex"], [/xmcnmobiletrade\.com$/, "xm"], [/(^|\.)bitunix\.com$/, "bitunix"], [/(^|\.)weex\.com$/, "weex"]];
+    for (var i = 0; i < refMap.length; i++) {
+      if (refMap[i][0].test(host) && /register|invite|join|signup|referral|u\/|u-link/i.test(a.href)) return "referral:" + refMap[i][1];
+    }
+    if (host === "t.me") return "telegram";
+    if (a.classList.contains("social")) return "social:" + slug(a.getAttribute("aria-label") || host);
+    return "outbound:" + slug(host);
+  }
+  function onActivate(e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var copy = t.closest("button.copy[data-code]");
+    if (copy) {
+      var card = copy.closest("article.ex");
+      send("copy", "copy:" + slug(card && card.id ? card.id.replace(/^ex-/, "") : "code"));
+      return;
+    }
+    var a = t.closest("a[href]");
+    if (!a) return;
+    var target = targetOf(a);
+    if (target) send("click", target);
+  }
+  document.addEventListener("click", onActivate, true);
+  document.addEventListener("auxclick", function (e) { if (e.button === 1) onActivate(e); }, true);
+  var pvSent = false;
+  function pv() { if (!pvSent) { pvSent = true; send("pv", "page"); } }
+  if (document.prerendering) document.addEventListener("prerenderingchange", pv, { once: true }); else pv();
+})();
+</script>
 </body>
 </html>
